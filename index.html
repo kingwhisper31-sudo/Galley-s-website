@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="Galley's Lounge & Bar, Sasa, Ibadan. Food, drinks, private rooms, game nights and unforgettable Friday and Sunday parties.">
+  <title>Galley's Lounge & Bar — The Night Is Yours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">G<span>•</span></div>
+    <div class="preloader-line"><i></i></div>
+    <p>PREPARING YOUR NIGHT</p>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Galley's home">
+      <img src="assets/galleys-logo-source.jpg" alt="Galley's Lounge and Bar logo">
+      <span>GALLEY'S<small>LOUNGE 'N' BAR</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#experience">The experience</a>
+      <a href="#menu">Food & drinks</a>
+      <a href="#events">What's on</a>
+      <a href="#gallery">Gallery</a>
+      <a class="nav-book" href="#reserve">Reserve a table <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <canvas id="oceanScene" aria-label="Animated 3D ship at sunset"></canvas>
+      <div class="hero-vignette"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal"><span></span> SASA · IBADAN · NIGERIA</p>
+        <h1 class="reveal">THE NIGHT<br><em>IS YOURS.</em></h1>
+        <p class="hero-copy reveal">Good food. Signature drinks. Electric nights.<br>Welcome to a different kind of escape.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#reserve">Make it a night <span>↗</span></a>
+          <a class="text-link" href="#experience">Discover Galley's <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-side-note">A GOOD NIGHT HAS A DESTINATION.</div>
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span><i></i><span>01 / 05</span>
+      </div>
+      <div class="hero-stamp"><b>G</b><span>EST. FOR<br>GOOD TIMES</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Galley's experience">
+      <div class="ticker-track">
+        <span>GOOD FOOD</span><b>✳</b><span>BETTER DRINKS</span><b>✳</b><span>UNFORGETTABLE NIGHTS</span><b>✳</b><span>FRIDAY & SUNDAY PARTIES</span><b>✳</b>
+        <span>GOOD FOOD</span><b>✳</b><span>BETTER DRINKS</span><b>✳</b><span>UNFORGETTABLE NIGHTS</span><b>✳</b><span>FRIDAY & SUNDAY PARTIES</span><b>✳</b>
+      </div>
+    </div>
+
+    <section class="intro section-pad" id="experience">
+      <div class="section-kicker reveal">01 — THE DESTINATION</div>
+      <div class="intro-grid">
+        <h2 class="reveal">NOT JUST A<br><em>PLACE TO GO.</em><br>A PLACE TO FEEL.</h2>
+        <div class="intro-copy reveal">
+          <p class="lead">Some nights deserve more than the usual.</p>
+          <p>At Galley's, the atmosphere sets the tone. Come through for great food, refreshing drinks, game nights, private moments and parties that keep the city moving.</p>
+          <a class="underlined-link" href="#gallery">Step inside <span>↗</span></a>
+        </div>
+      </div>
+      <div class="experience-photo reveal">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1800&q=85" alt="Atmospheric modern bar interior" loading="lazy">
+        <div class="photo-caption"><span>THE GALLEY'S MOOD</span><span>GOOD ENERGY ONLY.</span></div>
+      </div>
+    </section>
+
+    <section class="offerings section-pad" id="menu">
+      <div class="section-top">
+        <div><div class="section-kicker reveal">02 — THE GOOD STUFF</div><h2 class="reveal">COME FOR THE<br><em>CRAVINGS.</em></h2></div>
+        <p class="section-aside reveal">A table for the foodies, a glass for the good times, and a space for everyone who knows how to enjoy the moment.</p>
+      </div>
+      <div class="offering-grid">
+        <article class="offering-card offering-large reveal">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Beautifully presented food" loading="lazy">
+          <div class="offering-overlay"><span>01 / FOOD</span><h3>Made to<br>be savoured.</h3><a href="#reserve">Find your table ↗</a></div>
+        </article>
+        <article class="offering-card reveal">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=85" alt="Cocktail drinks" loading="lazy">
+          <div class="offering-overlay"><span>02 / DRINKS</span><h3>Raise the<br>standard.</h3><a href="#reserve">Make a toast ↗</a></div>
+        </article>
+        <article class="offering-card reveal">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1000&q=85" alt="Friends enjoying a night out" loading="lazy">
+          <div class="offering-overlay"><span>03 / GAME NIGHTS</span><h3>Play. Laugh.<br>Repeat.</h3><a href="#reserve">Bring your crew ↗</a></div>
+        </article>
+      </div>
+      <p class="menu-note">Menu items and pricing will be added once Galley's shares its current menu.</p>
+    </section>
+
+    <section class="events section-pad" id="events">
+      <div class="events-backdrop"></div>
+      <div class="section-kicker reveal">03 — THE NIGHTLIFE</div>
+      <div class="events-heading">
+        <h2 class="reveal">YOUR WEEKEND<br>JUST GOT <em>BETTER.</em></h2>
+        <p class="reveal">The lights come on. The music takes over. Make room for a night worth remembering.</p>
+      </div>
+      <div class="event-list">
+        <article class="event-row reveal"><span class="event-day">FRI</span><div><small>EVERY FRIDAY</small><h3>Friday at Galley's</h3><p>Kick off the weekend with music, drinks and good company.</p></div><a href="#reserve" aria-label="Book Friday night">↗</a></article>
+        <article class="event-row reveal"><span class="event-day">SUN</span><div><small>EVERY SUNDAY</small><h3>Sunday Sessions</h3><p>Close out the weekend with the right energy.</p></div><a href="#reserve" aria-label="Book Sunday night">↗</a></article>
+        <article class="event-row reveal"><span class="event-day">✳</span><div><small>SPECIAL EXPERIENCES</small><h3>Theme nights & more</h3><p>Watch this space for special events and announcements.</p></div><a href="#reserve" aria-label="Enquire about special events">↗</a></article>
+      </div>
+      <p class="event-note">Event names, dates and schedules are placeholders pending confirmation from Galley's.</p>
+    </section>
+
+    <section class="rooms section-pad">
+      <div class="rooms-copy">
+        <div class="section-kicker reveal">04 — YOUR OWN SPACE</div>
+        <h2 class="reveal">MAKE IT<br><em>PERSONAL.</em></h2>
+        <p class="reveal">A night out, a private celebration or a moment with your favourite people. Ask us about the rooms and spaces available at Galley's.</p>
+        <a class="button button-outline reveal" href="#reserve">Enquire about rooms <span>↗</span></a>
+      </div>
+      <div class="rooms-image reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85" alt="Warm private restaurant and lounge seating" loading="lazy"><span>YOUR NIGHT. YOUR SPACE.</span></div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery">
+      <div class="gallery-head"><div><div class="section-kicker reveal">05 — THE VIBE, IN REAL LIFE</div><h2 class="reveal">A LITTLE LOOK.<br><em>A LOT TO FEEL.</em></h2></div><a class="underlined-link reveal" href="https://www.instagram.com/galleyslounge_bar/" target="_blank" rel="noreferrer">Follow on Instagram ↗</a></div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall reveal"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1000&q=85" alt="Nightlife crowd and lights" loading="lazy"><span>THE ENERGY</span></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1000&q=85" alt="Bar atmosphere" loading="lazy"><span>THE SETTING</span></div>
+        <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=85" alt="Drinks at the bar" loading="lazy"><span>THE POUR</span></div>
+      </div>
+      <p class="gallery-note">Demo imagery for the first build. Galley's own photos and TikTok videos will replace these before launch.</p>
+    </section>
+
+    <section class="reserve section-pad" id="reserve">
+      <div class="reserve-glow"></div>
+      <div class="section-kicker reveal">06 — YOUR NIGHT STARTS HERE</div>
+      <div class="reserve-grid">
+        <div><h2 class="reveal">LET'S MAKE<br>IT A <em>NIGHT.</em></h2><p class="reveal">Tell us what you're planning. We'll help you take it from here.</p><div class="location-line reveal"><span>⌖</span><div><b>FIND GALLEY'S</b><br>No. 5 Ebedi, opposite Conoil Filling Station,<br>Sasa, Ibadan, Nigeria.</div></div></div>
+        <form class="booking-form reveal" id="bookingForm">
+          <label>Your name<input name="name" placeholder="How should we call you?" required></label>
+          <div class="form-two"><label>Phone number<input name="phone" type="tel" placeholder="+234..." required></label><label>Guests<select name="guests"><option>2 guests</option><option>3–4 guests</option><option>5–8 guests</option><option>9+ guests</option></select></label></div>
+          <div class="form-two"><label>Preferred date<input name="date" type="date" required></label><label>Experience<select name="experience"><option>Table reservation</option><option>Private room enquiry</option><option>Event booking</option><option>General enquiry</option></select></label></div>
+          <label>Anything else? <textarea name="message" rows="3" placeholder="Tell us a little more (optional)"></textarea></label>
+          <button class="button button-primary submit-button" type="submit">Send reservation request <span>↗</span></button>
+          <small class="form-hint">This opens WhatsApp with your request ready to send.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#top"><img src="assets/galleys-logo-source.jpg" alt=""><span>GALLEY'S<small>LOUNGE 'N' BAR</small></span></a><p>GOOD TIMES HAVE<br>A HOME IN IBADAN.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> GALLEY'S LOUNGE & BAR</span><span>SASA, IBADAN, NIGERIA</span><div><a href="https://www.instagram.com/galleyslounge_bar/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="#" id="footerWhatsapp">WHATSAPP ↗</a></div></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
